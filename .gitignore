@@ -1,0 +1,16 @@
+# Jangan upload dokumen laporan Word/Markdown maupun script pembuatnya
+reports/
+src/generate_word_report.py
+src/generate_notebook.py
+
+# Jangan upload dataset foto mentah (466 MB) agar ZIP repositori ringan & cepat diunduh
+Data Baju/
+
+# Cache & file sementara Python / Jupyter / OS
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+hasil_prediksi_*.csv
